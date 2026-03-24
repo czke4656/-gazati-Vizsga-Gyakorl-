@@ -1,0 +1,71 @@
+main {
+    place-items: center;
+    justify-content: center;
+    max-width: 1200px;
+    display: grid;
+    grid-template-areas: 
+    "h h h"
+    "as ar ar"
+    "as ar ar"
+    "f f f"
+    ;
+}
+
+header {
+    display: grid;
+    grid-area: h;
+    max-width: 1200px;
+}
+
+article {
+    display: grid;
+    grid-area: ar;
+    max-width: 800px;
+}
+
+aside {
+    display: grid;
+    grid-area: as;
+    max-width: 400px;
+}
+
+footer {
+    display: grid;
+    grid-area: f;
+    max-width: 1200px;
+}
+
+img {
+    max-width: 800px;
+    grid-area: img;
+}
+
+a {
+    grid-area: a;
+}
+@media (max-width: 800px) {
+    body {
+        grid-template-areas: 
+        "h"
+        "img"
+        "ar"
+        "as"
+        "f"
+        ;
+
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+    p {
+        font-size: 12px;
+    }
+    nav {
+        grid-template-areas: 
+        "a"
+        "a"
+        ;
+    }
+}
